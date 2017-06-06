@@ -1,0 +1,2 @@
+
+Quickly get up and running with an JavaScript ES6 MVC Application and Sass styling. It uses Gulp and Babel as simply as possible to transpile the source code into browser-ready JavaScript and CSS but you can easily adapt it to your own workflow.
